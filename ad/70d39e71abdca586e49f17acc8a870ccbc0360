@@ -1,0 +1,21 @@
+developer/state-derivation/jovay-ledger-snapshot.md
+  s_0cc73a5a1d8d93::t_32a07b8ceb0e82 31,59,64-65,67
+developer/state-derivation/start-state-derivation-sequencer.md
+  s_0cc73a5a1d8d93::t_32a07b8ceb0e82 25,60-62,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad70d39e71abdca586e49f17acc8a870ccbc0360",
+  "prompts": {},
+  "sessions": {
+    "s_0cc73a5a1d8d93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09e01-0047-74c1-886c-ac8ffb16e218",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "zouxyan <zouxueyan.zxy@antgroup.com>"
+    }
+  }
+}

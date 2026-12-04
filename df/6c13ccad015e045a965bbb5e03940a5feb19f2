@@ -1,0 +1,16 @@
+developer/state-derivation/jovay-ledger-snapshot.md
+  h_58718d8b21f536 31,59,64-65
+developer/state-derivation/start-state-derivation-sequencer.md
+  h_58718d8b21f536 60-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df6c13ccad015e045a965bbb5e03940a5feb19f2",
+  "prompts": {},
+  "humans": {
+    "h_58718d8b21f536": {
+      "author": "zouxyan <zouxueyan.zxy@antgroup.com>"
+    }
+  }
+}
